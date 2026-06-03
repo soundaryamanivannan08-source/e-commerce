@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #0b7c3b;
+    --primary-dark: #075226;
+    --text-dark: #111111;
+    --text-muted: #666666;
+    --bg-light: #f4fbf7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: var(--text-dark);
+}
+
+.error-container {
+    text-align: center;
+    max-width: 500px;
+    background: white;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.error-graphic {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.error-bag {
+    font-size: 100px;
+    color: rgba(11, 124, 59, 0.15);
+}
+
+.error-code {
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--primary-color);
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.error-container h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.error-container p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.error-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn-home, .btn-support {
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-home {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-home:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-support {
+    background-color: transparent;
+    color: var(--text-dark);
+    
+    border: 1px solid #ccc;
+}
+
+.btn-support:hover {
+    background-color: #fafafa;
+    border-color: #999;
+}
+
+@media (max-width: 480px) {
+    .error-actions {
+        flex-direction: column;
+    }
+    .error-container {
+        padding: 35px 20px;
+    }
+}

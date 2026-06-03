@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Discover Amazing Products</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-bag-shopping brand-icon"></i>
+                <span class="brand-name">Shop<span>Hub</span></span>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="404.html">About</a>
+                <div class="dropdown">
+                    <a href="#">Products <i class="fa-solid fa-chevron-down"></i></a>
+                </div>
+                <a href="404.html">Services</a>
+                <a href="404.html">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="login-btn"><i class="fa-regular fa-user"></i> Login</a>
+                <button class="hamburger action-btn" aria-label="Menu" style="display: none;">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-container">
+            <button class="carousel-arrow prev-arrow" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="hero-content">
+                <span class="badge">Best Collection 2024</span>
+                <h1>Discover Amazing<br>Products at <span class="highlight">Best Prices</span></h1>
+                <p>Shop the latest products: fashion, electronics, home essentials and more: all in one place.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#" class="btn btn-secondary">Explore Products</a>
+                </div>
+            </div>
+
+            <div class="hero-image-container">
+                <img src="./assets/img_1.webp" alt="Featured showcase products" class="hero-img">
+            </div>
+
+            <button class="carousel-arrow next-arrow" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <section class="categories-section container reveal">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-grid">
+            
+            <div class="category-card cat-fashion">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_2.webp" alt="Fashion">
+                </div>
+                <h3>Fashion</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-card cat-electronics">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_3.webp" alt="Electronics">
+                </div>
+                <h3>Electronics</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-card cat-home">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_4.webp" alt="Home & Living">
+                </div>
+                <h3>Home & Living</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-card cat-beauty">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_5.webp" alt="Beauty">
+                </div>
+                <h3>Beauty</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-card cat-accessories">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_6.webp" alt="Accessories">
+                </div>
+                <h3>Accessories</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="category-card cat-sports">
+                <div class="cat-image-wrapper">
+                    <img src="./assets/img_7.webp" alt="Sports">
+                </div>
+                <h3>Sports</h3>
+                <a href="#" class="shop-now-link">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured-products container reveal">
+        <div class="section-header-inline">
+            <div class="title-deal">
+                <h2 class="section-title-left">Featured Products</h2>
+                <p class="section-subtitle-text">Handpicked trending items chosen specifically for premium quality assurance</p>
+            </div>
+            <div class="filter-pills">
+                <button class="pill active">All</button>
+                <button class="pill">Popular</button>
+                <button class="pill">New</button>
+            </div>
+        </div>
+
+        <div class="featured-products-grid">
+            <div class="product-card animate-card">
+                <span class="sale-badge new-tag">New</span>
+                <div class="prod-image">
+                    <img src="./assets/img_8.webp" alt="Studio Premium Wireless Over-Ear Headphones">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Electronics</p>
+                    <h4 class="prod-title"><a href="#">Studio Premium Wireless Over-Ear Headphones</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(142)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$299.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card animate-card">
+                <span class="sale-badge discount-tag">-15%</span>
+                <div class="prod-image">
+                    <img src="./assets/img_9.webp" alt="Classic Minimalist Analog Quartz Watch">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Watches</p>
+                    <h4 class="prod-title"><a href="#">Classic Minimalist Analog Quartz Watch</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(96)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <div class="prices">
+                            <span class="current-price">$110.00</span>
+                            <span class="old-price">$130.00</span>
+                        </div>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card animate-card">
+                <span class="sale-badge hot-tag">Hot</span>
+                <div class="prod-image">
+                    <img src="./assets/img_10.webp" alt="Eternity Luxury French Parfum Spray">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Beauty</p>
+                    <h4 class="prod-title"><a href="#">Eternity Luxury French Parfum Spray</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(210)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$85.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card animate-card">
+                <div class="prod-image">
+                    <img src="./assets/img_11.webp" alt="Sport Velocity Cushion Running Shoes">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn" aria-label="Quick View"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Footwear</p>
+                    <h4 class="prod-title"><a href="#">Sport Velocity Cushion Running Shoes</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(315)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$125.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="flash-sale container reveal">
+        <div class="section-header-inline">
+            <div class="title-deal">
+                <h2 class="section-title-left">Deals of the Day</h2>
+                <div class="countdown-timer">
+                    <div class="time-block"><span>08</span>h</div>:
+                    <div class="time-block"><span>43</span>m</div>:
+                    <div class="time-block"><span>12</span>s</div>
+                </div>
+            </div>
+            <a href="#" class="view-all-link">View All Deals <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="sale-tag">-25%</span>
+                <div class="prod-image">
+                    <img src="./assets/img_12.webp" alt="Product Name">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Electronics</p>
+                    <h4 class="prod-title"><a href="#">Wireless Noise-Cancelling Headphones</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(42)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <div class="prices">
+                            <span class="current-price">$149.00</span>
+                            <span class="old-price">$199.00</span>
+                        </div>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="sale-tag hot">Hot</span>
+                <div class="prod-image">
+                    <img src="./assets/img_13.webp" alt="Product Name">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Beauty</p>
+                    <h4 class="prod-title"><a href="#">Advanced Hydration Skin Cream Pack</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(118)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <div class="prices">
+                            <span class="current-price">$39.00</span>
+                        </div>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <span class="sale-tag">-40%</span>
+                <div class="prod-image">
+                    <img src="./assets/img_14.webp" alt="Product Name">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Fashion</p>
+                    <h4 class="prod-title"><a href="#">Classic Canvas Sneakers Minimalist</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+                        <span>(29)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <div class="prices">
+                            <span class="current-price">$45.00</span>
+                            <span class="old-price">$75.00</span>
+                        </div>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="prod-image">
+                    <img src="./assets/img_15.webp" alt="Product Name">
+                    <div class="prod-actions">
+                        <button class="icon-action-btn"><i class="fa-regular fa-heart"></i></button>
+                        <button class="icon-action-btn"><i class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Home & Living</p>
+                    <h4 class="prod-title"><a href="#">Modern Velvet Accent Armchair</a></h4>
+                    <div class="prod-rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                        <span>(56)</span>
+                    </div>
+                    <div class="prod-price-row">
+                        <div class="prices">
+                            <span class="current-price">$210.00</span>
+                        </div>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-banners container reveal">
+        <div class="banner-box left-box">
+            <div class="banner-text">
+                <span class="box-badge">Limited Deal</span>
+                <h3>Upgrade Your Workspace</h3>
+                <p>Get up to 35% off on minimalist premium desk electronics and chairs.</p>
+                <a href="#" class="banner-btn">Discover Now</a>
+            </div>
+        </div>
+        <div class="banner-box right-box">
+            <div class="banner-text">
+                <span class="box-badge alt">Trending Collection</span>
+                <h3>Summer Vibes & Outfits</h3>
+                <p>Explore lightweight linen apparel and accessories optimized for heat.</p>
+                <a href="#" class="banner-btn">Shop Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trending-products container reveal">
+        <div class="section-center-heading">
+            <h2 class="section-title">Trending Top Sellers</h2>
+            <div class="tabs-navigation">
+                <button class="tab-link active">All Products</button>
+                <button class="tab-link">New Arrivals</button>
+                <button class="tab-link">Top Rated</button>
+            </div>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="prod-image">
+                    <img src="./assets/img_16.webp" alt="Product">
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Fashion</p>
+                    <h4 class="prod-title"><a href="#">Women Suede Premium Heels</a></h4>
+                    <div class="prod-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> <span>(84)</span></div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$89.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="prod-image">
+                    <img src="./assets/img_17.webp" alt="Product">
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Accessories</p>
+                    <h4 class="prod-title"><a href="#">Retro Acetate Luxury Sunglasses</a></h4>
+                    <div class="prod-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i> <span>(19)</span></div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$55.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="prod-image">
+                    <img src="./assets/img_18.webp" alt="Product">
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Electronics</p>
+                    <h4 class="prod-title"><a href="#">Vintage Instax Film Camera 4K</a></h4>
+                    <div class="prod-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> <span>(156)</span></div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$120.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="prod-image">
+                    <img src="./assets/img_19.webp" alt="Product">
+                </div>
+                <div class="prod-details">
+                    <p class="prod-cat">Accessories</p>
+                    <h4 class="prod-title"><a href="#">Rugged Canvas Waterproof Backpack</a></h4>
+                    <div class="prod-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> <span>(210)</span></div>
+                    <div class="prod-price-row">
+                        <span class="current-price">$78.00</span>
+                        <button class="add-to-cart-btn"><i class="fa-solid fa-basket-shopping"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-bar container reveal">
+        <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-truck-moving"></i></div>
+            <div class="feature-info">
+                <h4>Free Shipping</h4>
+                <p>On orders over $50</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+            <div class="feature-info">
+                <h4>Easy Returns</h4>
+                <p>30 days return policy</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="feature-info">
+                <h4>Secure Payment</h4>
+                <p>100% secure checkout</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+            <div class="feature-info">
+                <h4>24/7 Support</h4>
+                <p>Dedicated support</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section container reveal">
+        <div class="testimonials-header">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <p class="section-subtitle">Real experiences shared by verified shoppers worldwide</p>
+        </div>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"The shipping speed blew my expectations out of the water. The premium headphones packaging was pristine, and the customer support team guided me perfectly through an active tracking configuration issue."</p>
+                <div class="client-profile">
+                    <img src="./assets/img_20.webp" alt="Sarah Jenkins">
+                    <div class="client-info">
+                        <h4>Sarah Jenkins</h4>
+                        <p class="client-meta">Verified Buyer • 2 days ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"Finding premium online watches with authentic build values is usually difficult. This model exceeded my design standards entirely. It looks strikingly elegant on-wrist and handles bumps without scratching."</p>
+                <div class="client-profile">
+                    <img src="./assets/img_21.webp" alt="David K.">
+                    <div class="client-info">
+                        <h4>David K.</h4>
+                        <p class="client-meta">Verified Buyer • 1 week ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"Returning mismatched sizes can be a major pain, but their instant returns processing workflow was totally effortless. I safely exchanged running shoes within 48 hours. Absolute five-star customer convenience!"</p>
+                <div class="client-profile">
+                    <img src="./assets/img_22.webp" alt="Elena Rostova">
+                    <div class="client-info">
+                        <h4>Elena Rostova</h4>
+                        <p class="client-meta">Verified Buyer • 3 weeks ago</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section container reveal">
+        <h2 class="section-title-center">Frequently Asked Questions</h2>
+        
+        <div class="faq-container">
+            <details class="faq-item" open>
+                <summary class="faq-question">
+                    <span>How long does global order processing and shipping take?</span>
+                    <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                </summary>
+                <div class="faq-answer">
+                    <p>Standard domestic deliveries process immediately and arrive within 3-5 standard business days. Worldwide international shipping options generally require 7-14 business days, fluctuating dynamically depending on your region's custom clearing constraints.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>What is your returns policy, and how do I initiate one?</span>
+                    <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                </summary>
+                <div class="faq-answer">
+                    <p>We provide a hassle-free, 30-day window to process unwanted products. Items must stay in unboxed condition alongside original product stickers. Simply print pre-paid slips through our user profile returns portal to drop items at local postage stations instantly.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Are my payments protected securely during checkouts?</span>
+                    <i class="fa-solid fa-chevron-down toggle-icon"></i>
+                </summary>
+                <div class="faq-answer">
+                    <p>Yes. All platform purchases handle dynamic verification securely via 256-bit AES-encrypted transport connections. Financial details are never exposed or saved externally on central network hosting instances.</p>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">
+                    <i class="fa-solid fa-bag-shopping brand-icon"></i>
+                    <span class="brand-name">Shop<span style="color:var(--primary-color)">Hub</span></span>
+                </div>
+                <p class="footer-desc">Your ultimate target to shop the latest designs across electronics, global fashion arrays, and domestic structural items safely.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Shopping</h3>
+                <ul>
+                    <li><a href="#">Fashion Catalogue</a></li>
+                    <li><a href="#">Electronics Hub</a></li>
+                    <li><a href="#">Home & Interiors</a></li>
+                    <li><a href="#">Beauty Essentials</a></li>
+                    <li><a href="#">Special Sales</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="#">Track Orders</a></li>
+                    <li><a href="#">Shipping Rates & Policies</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">FAQs Helpdesk</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter-col">
+                <h3>Stay Connected</h3>
+                <p>Subscribe to accept regular deal announcements, seasonal discount codes, and inventory changes.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email address" required autocomplete="email">
+                    <button type="submit" class="newsletter-btn">Join</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p>&copy; 2026 ShopHub E-Commerce Global Inc. All rights reserved.</p>
+            <div class="payment-badges">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-paypal"></i>
+                <i class="fa-brands fa-cc-apple-pay"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
